@@ -1,0 +1,9 @@
+source_dir: "C:\\BackupSource"
+backup_dir: "C:\\BackupArchive"
+archive_name: "backup.zip"
+file_masks:
+  - "*.txt"
+  - "*.docx"
+  - "test_*"
+  - "file?.dat"
+check_interval: 10
